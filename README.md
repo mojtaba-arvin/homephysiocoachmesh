@@ -1,18 +1,28 @@
-# GitHub Repository Bootstrap
+# HomePhysioCoachMesh
 
-[GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
+Home-physiotherapy companion for following therapist-prescribed exercises, observing movement, tracking adherence, pain, and difficulty, and summarizing patient progress for the treating professional.
 
-**A GitHub-native foundation for repository standards and agent work recovery—without surrendering repository ownership to an external control plane.**
+Between clinical appointments, patients may need support following an exercise plan prescribed by their physiotherapist. The treating professional may also need a clearer view of adherence, movement observations, pain, difficulty, and progress reported between visits. HomePhysioCoachMesh is intended to support that supervised home-exercise workflow.
 
-A conventional repository template solves the first day of a project. Bootstrap addresses two harder lifecycle problems: safely evolving shared engineering standards, and giving AI agents durable, recoverable work state without introducing an external state service or transferring repository ownership.
+The product concept focuses on:
+- Presenting and following therapist-prescribed home exercises.
+- Observing movement and recording relevant feedback.
+- Tracking exercise adherence, pain, and difficulty over time.
+- Summarizing patient progress for review by the treating professional.
+- Supporting communication between appointments without replacing clinical oversight.
 
-This repository is both the maintained implementation and the canonical GitHub template source. It supports three deliberate workflows:
+These are product capability areas to validate, not claims of clinical efficacy, guaranteed recovery, or improved adherence. The product does not autonomously diagnose, prescribe, or change treatment.
 
-- **Initialize** new repositories from a reusable engineering baseline.
-- **Adopt** existing repositories through read-only assessment and a reviewable pull request, without recreating the project.
-- **Update** shared, explicitly managed files from an immutable Bootstrap revision through a deterministic plan and destination pull request.
+## Product documentation
 
-The design is ownership-aware: shared files can evolve, while project-owned files, owner-managed settings, and independently managed components remain outside the updater's write authority.
+- [Product overview](docs/product/overview.md)
+- [Product scope and boundaries](docs/product/scope.md)
+- [Competitive landscape](docs/product/competitive-landscape.md)
+- [Naming status](docs/product/naming.md)
+- [Product discovery questions](docs/product/discovery-questions.md)
+- [Documentation index](docs/product/README.md)
+
+> **Repository engineering baseline:** The sections below retain the inherited repository governance, contribution, adoption, and agent guidance. They describe how this repository is maintained; they are not HomePhysioCoachMesh product capabilities.
 
 ## Why this exists
 
